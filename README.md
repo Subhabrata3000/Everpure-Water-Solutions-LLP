@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173
+Then open :(https://everpure-water-solutions-llpin.vercel.app/)
 
 You can also use `pnpm install && pnpm dev` or `yarn && yarn dev`.
 
