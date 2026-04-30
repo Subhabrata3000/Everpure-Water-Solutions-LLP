@@ -4,16 +4,9 @@ Cinematic premium landing page for Everpure Water Solutions LLP.
 Built with React 19, Vite 7, Tailwind v4, Framer Motion, GSAP, Lenis,
 React Three Fiber, and wouter.
 
-## Run locally
 
-Requires Node.js 20 or later.
 
-```bash
-npm install
-npm run dev
-```
-
-Then open :(https://everpure-water-solutions-llpin.vercel.app/)
+You Can See the Website :(https://everpure-water-solutions-llpin.vercel.app/)
 
 You can also use `pnpm install && pnpm dev` or `yarn && yarn dev`.
 
